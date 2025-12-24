@@ -1,0 +1,7 @@
+www
+mail
+admin
+api
+dev
+test
+blog
